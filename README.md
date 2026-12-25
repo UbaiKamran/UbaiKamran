@@ -1,11 +1,4 @@
-<p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Ubai Kamran. I build AI that answers from real sources. An animated search finds matching projects on a map of his work.">
-</picture>
-</p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp"><source type="image/avif" srcset="assets/hero.avif"><img src="assets/hero.webp" width="100%" alt="Ubai Kamran, spelled out in thousands of printed pages. The pages blow apart and one flies forward. It reads: I build AI that answers from real sources."></picture></p>
 
 I'm an Artificial Intelligence undergraduate at **UET Lahore** who builds language-model applications and ships them. Most of my work sits where a model meets a real source: a 251-page prospectus, a live website, a spoken command. I care whether the answer is right, and whether you can check it.
 
@@ -13,54 +6,62 @@ I'm an Artificial Intelligence undergraduate at **UET Lahore** who builds langua
 
 ## Selected work
 
+<a href="https://ubai-portfollio.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/laptop-still.webp"><source type="image/avif" srcset="assets/laptop.avif"><img src="assets/laptop.webp" width="100%" alt="A laptop opens and plays the portfolio site, where a moving lens turns a portrait to glass"></picture></a>
+
+### [My portfolio](https://ubai-portfollio.vercel.app/)
+
+Move your cursor over the portrait and it turns to glass. Behind that first screen are my projects, skills, education and CV.
+
+<sub>Next.js · TypeScript · Tailwind CSS</sub>
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/UbaiKamran/Queueless"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/queueless-dark.svg"><img src="assets/queueless-light.svg" width="100%" alt="People in a line move forward as the ticket number being served changes"></picture></a>
+      <a href="https://github.com/UbaiKamran/Queueless"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/queue-still.webp"><source type="image/avif" srcset="assets/queue.avif"><img src="assets/queue.webp" width="100%" alt="Game pieces hop forward in a line while a flip board counts up the ticket being served"></picture></a>
       <h3><a href="https://github.com/UbaiKamran/Queueless">QueueLess</a></h3>
       <p>Queue management for banks, hospitals and universities. One tap gets a ticket, urgent people go sooner, and nobody waits forever. It began at the Cloud Forge AI Hackathon '26 with team We4.</p>
       <p><sub>Python · FastAPI · SQLite · JavaScript</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/UbaiKamran/UET-RAG-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rag-dark.svg"><img src="assets/rag-light.svg" width="100%" alt="A search finds one line in a document, then an answer is written that cites it"></picture></a>
+      <a href="https://github.com/UbaiKamran/The-Great-POS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/pos-still.webp"><source type="image/avif" srcset="assets/pos.avif"><img src="assets/pos.webp" width="100%" alt="A shop till shows the real app while a receipt prints, curls over and flies away"></picture></a>
+      <h3><a href="https://github.com/UbaiKamran/The-Great-POS">Metro POS</a></h3>
+      <p>Point of sale, stock and accounts for retail shops in one web app. Scan, sell, print the receipt, then see profit, credit and low stock on the dashboard. Admins and cashiers each get their own access.</p>
+      <p><sub>Next.js 16 · React 19 · TypeScript · Supabase</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/UbaiKamran/UET-RAG-Assistant"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/book-still.webp"><source type="image/avif" srcset="assets/book.avif"><img src="assets/book.webp" width="100%" alt="The pages of a book flick past, then one line lifts off the page: every answer shows its source"></picture></a>
       <h3><a href="https://github.com/UbaiKamran/UET-RAG-Assistant">UET RAG Assistant</a></h3>
       <p>Ask about UET's undergraduate prospectus and get an answer with its sources. If the prospectus doesn't say, neither does the bot. It took 50+ questions in its first 24 hours.</p>
       <p><sub>ChromaDB · Sentence-Transformers · Groq · Streamlit</sub><br><a href="https://uet-rag-assistant.streamlit.app/">Try the live demo</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/UbaiKamran/Eye-Scan-Ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eyescan-dark.svg"><img src="assets/eyescan-light.svg" width="100%" alt="A small window steps across an eye and fills in a feature map"></picture></a>
+      <a href="https://github.com/UbaiKamran/Eye-Scan-Ai"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/eye-still.webp"><source type="image/avif" srcset="assets/eye.avif"><img src="assets/eye.webp" width="100%" alt="An eye looks around, then slides apart into slices that show what a neural network sees"></picture></a>
       <h3><a href="https://github.com/UbaiKamran/Eye-Scan-Ai">EyeScan AI</a></h3>
       <p>A convolutional network pipeline for eye conditions, from image upload to prediction, built during my internship at NCAI Lahore. The public repo holds the pipeline, not trained weights.</p>
       <p><sub>TensorFlow · Keras · NumPy · Streamlit</sub></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/UbaiKamran/J.A.R.V.I.S"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/voice-dark.svg"><img src="assets/voice-light.svg" width="100%" alt="A quiet sound wave springs to life when the assistant hears its name"></picture></a>
+      <a href="https://github.com/UbaiKamran/J.A.R.V.I.S"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/voice-still.webp"><source type="image/avif" srcset="assets/voice.avif"><img src="assets/voice.webp" width="100%" alt="A ball of black liquid metal bursts into spikes with each spoken word"></picture></a>
       <h3><a href="https://github.com/UbaiKamran/J.A.R.V.I.S">J.A.R.V.I.S</a></h3>
       <p>A voice assistant that wakes on its name, opens sites, plays music and reads the news. Anything it doesn't recognise goes to a language model.</p>
       <p><sub>SpeechRecognition · pyttsx3 · OpenRouter</sub></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/UbaiKamran/Web-Scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/scraper-dark.svg"><img src="assets/scraper-light.svg" width="100%" alt="Three lines are picked out of a web page and placed into a table"></picture></a>
+      <a href="https://github.com/UbaiKamran/Web-Scraper"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/scraper-still.webp"><source type="image/avif" srcset="assets/scraper.avif"><img src="assets/scraper.webp" width="100%" alt="A web page falls to pieces and only the useful blocks fly across into a neat table"></picture></a>
       <h3><a href="https://github.com/UbaiKamran/Web-Scraper">AI Web Scraper</a></h3>
       <p>Give it a page and say what you want in plain English. Selenium loads the page, BeautifulSoup strips it down, and a language model pulls out the fields.</p>
       <p><sub>Selenium · BeautifulSoup · OpenRouter · Streamlit</sub></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/UbaiKamran/mobile-price-predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/price-dark.svg"><img src="assets/price-light.svg" width="100%" alt="A line settles onto scattered points, then reads off a predicted price"></picture></a>
-      <h3><a href="https://github.com/UbaiKamran/mobile-price-predictor">Mobile Price Predictor</a></h3>
-      <p>Estimates what a phone should cost from its specs using ridge regression. Move a slider and the price follows.</p>
-      <p><sub>scikit-learn · pandas · Streamlit</sub><br><a href="https://mobile-price-predictor-4fucwpygpvk2psqvr3nztw.streamlit.app/">Try the live demo</a></p>
-    </td>
   </tr>
 </table>
 
-**Also built:** a WhatsApp support bot for restaurants and hotels (Meta Cloud API, FastAPI, Groq), my [interactive portfolio](https://ubai-portfollio.vercel.app/) (Next.js, TypeScript, Tailwind CSS), and [snake-water-gun](https://github.com/UbaiKamran/snake-water-gun.py), the small Python game where it started.
+**Also built:** a WhatsApp support bot for restaurants and hotels (Meta Cloud API, FastAPI, Groq) and [snake-water-gun](https://github.com/UbaiKamran/snake-water-gun.py), the small Python game where it started.
 
-<sub>Live demos sleep when idle. If one is asleep, press the wake button and give it a minute.</sub>
+<sub>The live demo sleeps when idle. If it is asleep, press the wake button and give it a minute.</sub>
 
 ## Toolbox
 
@@ -111,6 +112,10 @@ I'm an Artificial Intelligence undergraduate at **UET Lahore** who builds langua
   <tr>
     <td><b>AI internship</b></td>
     <td>National Center of Artificial Intelligence (NCAI), Lahore</td>
+  </tr>
+  <tr>
+    <td><b>Cloud internship</b></td>
+    <td>2B Vision Software House with NAVTTC, working on AWS</td>
   </tr>
   <tr>
     <td><b>Intermediate</b></td>
