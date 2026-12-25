@@ -33,8 +33,8 @@ Move your cursor over the portrait and it turns to glass. Behind that first scre
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://uet-rag-assistant.streamlit.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/book-still.webp"><source type="image/avif" srcset="assets/book.avif"><img src="assets/book.webp" width="100%" alt="The pages of a book flick past, then one line lifts off the page: every answer shows its source"></picture></a>
-      <h3><a href="https://uet-rag-assistant.streamlit.app/">UET RAG Assistant</a></h3>
+      <a href="https://github.com/UbaiKamran/UET-RAG-Assistant"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/book-still.webp"><source type="image/avif" srcset="assets/book.avif"><img src="assets/book.webp" width="100%" alt="The pages of a book flick past, then one line lifts off the page: every answer shows its source"></picture></a>
+      <h3><a href="https://github.com/UbaiKamran/UET-RAG-Assistant">UET RAG Assistant</a></h3>
       <p>Ask about UET's undergraduate prospectus and get an answer with its sources. If the prospectus doesn't say, neither does the bot. It took 50+ questions in its first 24 hours.</p>
       <p><sub>ChromaDB · Sentence-Transformers · Groq · Streamlit</sub></p>
       <p><b><a href="https://uet-rag-assistant.streamlit.app/">Try the live demo</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/UbaiKamran/UET-RAG-Assistant">Code</a></b></p>
@@ -78,7 +78,7 @@ The linked tools below open a project that uses them.
 <table>
   <tr>
     <td><b>AI and LLMs</b></td>
-    <td><a href="https://github.com/UbaiKamran/Web-Scraper">LangChain</a> · <a href="https://uet-rag-assistant.streamlit.app/">ChromaDB</a> · <a href="https://uet-rag-assistant.streamlit.app/">Sentence-Transformers</a> · <a href="https://uet-rag-assistant.streamlit.app/">Groq</a> · <a href="https://github.com/UbaiKamran/J.A.R.V.I.S">OpenRouter</a></td>
+    <td><a href="https://github.com/UbaiKamran/Web-Scraper">LangChain</a> · <a href="https://github.com/UbaiKamran/UET-RAG-Assistant">ChromaDB</a> · <a href="https://github.com/UbaiKamran/UET-RAG-Assistant">Sentence-Transformers</a> · <a href="https://github.com/UbaiKamran/UET-RAG-Assistant">Groq</a> · <a href="https://github.com/UbaiKamran/J.A.R.V.I.S">OpenRouter</a></td>
   </tr>
   <tr>
     <td><b>Machine learning</b></td>
